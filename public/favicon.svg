@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26304d"/>
+      <stop offset="1" stop-color="#0f1117"/>
+    </linearGradient>
+    <!-- Each path is cut where the other one passes over it: green on the right half, blue on the left -->
+    <clipPath id="left"><rect width="512" height="1024"/></clipPath>
+    <clipPath id="right"><rect x="512" width="512" height="1024"/></clipPath>
+    <mask id="under-blue" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <path d="M236 682 C355 682 393 342 512 342 C631 342 669 682 788 682" fill="none" stroke="#000" stroke-width="136" clip-path="url(#right)"/>
+    </mask>
+    <mask id="under-green" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <path d="M236 342 C355 342 393 682 512 682 C631 682 669 342 788 342" fill="none" stroke="#000" stroke-width="136" clip-path="url(#left)"/>
+    </mask>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <!-- Two goroutines taking turns. The tall, open twist keeps the gap visible at 16px. -->
+  <g mask="url(#under-blue)">
+    <path d="M236 342 C355 342 393 682 512 682 C631 682 669 342 788 342" fill="none" stroke="#4fc06a" stroke-width="84" stroke-linecap="round"/>
+  </g>
+  <g mask="url(#under-green)">
+    <path d="M236 682 C355 682 393 342 512 342 C631 342 669 682 788 682" fill="none" stroke="#6fa0ff" stroke-width="84" stroke-linecap="round"/>
+  </g>
+</svg>
