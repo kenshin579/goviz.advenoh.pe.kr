@@ -5,6 +5,9 @@
 .small header, .small .side, .small .legend, .small .count, .small .bar .group:last-child { display: none !important; }
 .small .body { grid-template-rows: minmax(0, 1fr) !important; }
 .small .bar button { height: 44px !important; min-width: 52px; font-size: 15px !important; }
+/* Without the list of goroutines there is room for the names of the views. */
+.small .tabs label { display: none !important; }
+.small .tabs button { flex: 1 1 auto !important; max-width: none !important; text-align: center !important; padding-inline: 6px !important; min-height: 44px; }
 .small canvas { touch-action: pan-y !important; }
 
 .bare header, .bare .side, .bare .legend, .bare .bar, .bare .tabs, .bare .caption { display: none !important; }
