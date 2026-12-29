@@ -1,0 +1,11 @@
+/* What the site hides of the app, which is made for a window on a desktop. */
+.starting main { visibility: hidden; }
+.open-btn, .primary { display: none !important; }
+
+.small header, .small .side, .small .legend, .small .count, .small .bar .group:last-child { display: none !important; }
+.small .body { grid-template-rows: minmax(0, 1fr) !important; }
+.small .bar button { height: 44px !important; min-width: 52px; font-size: 15px !important; }
+.small canvas { touch-action: pan-y !important; }
+
+.bare header, .bare .side, .bare .legend, .bare .bar, .bare .tabs, .bare .caption { display: none !important; }
+.bare .body { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: minmax(0, 1fr) !important; }
